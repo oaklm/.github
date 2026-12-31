@@ -15,6 +15,7 @@ npm install -g @oaklm/cli && oak
 **What is here**
 
 - [claude-code-deepseek](https://github.com/oaklm/claude-code-deepseek): use Claude Code, Codex and OpenCode with DeepSeek, and what 100 steps cost
+- [pull-request-review](https://github.com/oaklm/pull-request-review): a GitHub Action that reads each pull request and leaves one comment with the bugs it found
 - [token-receipt](https://github.com/oaklm/token-receipt): see what your coding agent already used, without sending anything anywhere
 - [image-tokens](https://github.com/oaklm/image-tokens): how many tokens a picture costs at OpenAI, Claude, Gemini and DeepSeek, also [in the browser](https://oaklm.com/image-tokens)
 - [receipt-test](https://github.com/oaklm/receipt-test): 60 test pictures, and what it costs to read 1,000 of them with three models
