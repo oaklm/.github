@@ -1,6 +1,6 @@
 ### One API key for low-cost AI models
 
-[OakLM](https://oaklm.com) works with Claude Code, Codex, OpenCode, Cline, n8n and any app that speaks the OpenAI or Anthropic format. Pay as you go from $5. The credit never expires, and you need no email address.
+[OakLM](https://oaklm.com) works with Claude Code, Codex, OpenCode, Cline, n8n and any app that speaks the OpenAI or Anthropic format. Most of the models also read pictures. Pay as you go from $5. The credit never expires, and you need no email address.
 
 ![A coding agent finds two security holes in a small shop, fixes them and adds three tests. It took 16 seconds and cost $0.0004.](session.gif)
 
@@ -16,7 +16,9 @@ npm install -g @oaklm/cli && oak
 
 - [claude-code-deepseek](https://github.com/oaklm/claude-code-deepseek): use Claude Code, Codex and OpenCode with DeepSeek, and what 100 steps cost
 - [token-receipt](https://github.com/oaklm/token-receipt): see what your coding agent already used, without sending anything anywhere
-- [hermes-oaklm](https://github.com/oaklm/hermes-oaklm): the provider for Hermes Agent
+- [receipt-test](https://github.com/oaklm/receipt-test): 60 test pictures, and what it costs to read 1,000 of them with three models
+- [bug-hunt](https://github.com/oaklm/bug-hunt): twelve small projects with a bug each, to see which low-cost models really fix them
+- Add-ons for [Hermes Agent](https://github.com/oaklm/hermes-oaklm), [Pi](https://github.com/oaklm/pi-oaklm) and [n8n](https://github.com/oaklm/n8n-nodes-oaklm)
 
 **Good to know**
 
