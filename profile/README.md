@@ -21,6 +21,7 @@ npm install -g @oaklm/cli && oak
 - [image-tokens](https://github.com/oaklm/image-tokens): how many tokens a picture costs at OpenAI, Claude, Gemini and DeepSeek, also [in the browser](https://oaklm.com/image-tokens)
 - [receipt-test](https://github.com/oaklm/receipt-test): 60 test pictures, and what it costs to read 1,000 of them with three models
 - [bug-hunt](https://github.com/oaklm/bug-hunt): twelve small projects with a bug each, to see which low-cost models really fix them
+- [reasoning-content-test](https://github.com/oaklm/reasoning-content-test): a small script that shows whether an API answers 400 when an agent leaves out `reasoning_content`
 - Add-ons for [Hermes Agent](https://github.com/oaklm/hermes-oaklm), [Pi](https://github.com/oaklm/pi-oaklm) and [n8n](https://github.com/oaklm/n8n-nodes-oaklm)
 
 **Good to know**
